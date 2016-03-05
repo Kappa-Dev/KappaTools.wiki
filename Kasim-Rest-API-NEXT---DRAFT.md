@@ -24,7 +24,7 @@ Schemes: HTTP
 ## Paths
 ### Parse code
 ```
-GET /parse
+POST /parse
 ```
 
 #### Description
@@ -52,12 +52,12 @@ occur.
 
 ### start running a simulation
 ```
-POST /process
+POST /run
 ```
 
 #### Description
 
-Given the code and parameters start running a simmulation.
+Given the code and parameters start running a simulation.
 
 
 #### Parameters
@@ -172,15 +172,15 @@ returns information about the build.
 ### Status
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
-|plot||false|#Plot||
+|plot||true|#Plot||
 |time_percentage||false|number||
 |event||false|integer||
-|event_percentage||false|integer||
+|event_percentage||false|number||
 |tracked_events||false|integer||
 |unary_distances||false|UnaryDistances array||
 |snapshots||false|Snapshot array||
 |flux_maps||false|FluxMap array||
-|is_running||false|boolean||
+|is_running||true|boolean||
 |code||false|string||
 |nb_plot||false|integer||
 |max_time||false|number||
