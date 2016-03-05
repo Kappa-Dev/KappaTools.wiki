@@ -150,14 +150,14 @@ returns information about the build.
 ### Observable
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
-|time||false|number||
-|values||false|number array||
+|time||true|number||
+|values||true|number array||
 
 
 ### RunParameters
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
-|code||false|string||
+|code||true|string||
 |nb_plot||false|integer||
 |max_time||false|number||
 |max_events||false|integer||
@@ -166,7 +166,7 @@ returns information about the build.
 ### Plot
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
-|observables||false|Observable array||
+|observables||true|Observable array||
 
 
 ### Status
@@ -188,4 +188,4 @@ returns information about the build.
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |build||false|string||
-|version||false|string||
+|version||true|string||
