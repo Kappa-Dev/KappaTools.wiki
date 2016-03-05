@@ -154,7 +154,7 @@ returns information about the build.
 |values||false|number array||
 
 
-### Parameter
+### RunParameters
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |code||false|string||
@@ -181,10 +181,7 @@ returns information about the build.
 |snapshots||false|Snapshot array||
 |flux_maps||false|FluxMap array||
 |is_running||true|boolean||
-|code||false|string||
-|nb_plot||false|integer||
-|max_time||false|number||
-|max_events||false|integer||
+|run_parameters||false|RunParameters||
 
 
 ### Version
