@@ -85,15 +85,14 @@ Given the code and parameters start running a simulation.
 
 * Process
 
-### Status of running simulation
+### Results of running simulation
 ```
 GET /process/{token}
 ```
 
 #### Description
 
-Status of simulation.
-
+Results of simulation.
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -104,7 +103,7 @@ Status of simulation.
 #### Responses
 |HTTP Code|Description|Schema|
 |----|----|----|
-|200|state of the running process|Status|
+|200|state of the running process|SimulationResults|
 |400|Errors|No Content|
 
 
@@ -169,19 +168,24 @@ returns information about the build.
 |observables||true|Observable array||
 
 
-### Status
+### SimulationResults
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
+|progress||true|Progress||
 |plot||true|#Plot||
+|unary_distances||false|UnaryDistances array||
+|snapshots||false|Snapshot array||
+|flux_maps||false|FluxMap array||
+|run_parameters||false|RunParameters||
+
+### Progress
+|Name|Description|Required|Schema|Default|
+|----|----|----|----|----|
 |time_percentage||false|number||
 |event||false|integer||
 |event_percentage||false|number||
 |tracked_events||false|integer||
-|unary_distances||false|UnaryDistances array||
-|snapshots||false|Snapshot array||
-|flux_maps||false|FluxMap array||
 |is_running||true|boolean||
-|run_parameters||false|RunParameters||
 
 
 ### Version
